@@ -1,0 +1,10 @@
+fastf1
+pandas
+numpy
+plotly
+streamlit
+fastapi
+uvicorn
+scikit-learn
+joblib
+matplotlib
